@@ -53,6 +53,34 @@ defmodule Kaffy.MixProject do
 
   defp package() do
     [
+      files: [
+        "lib",
+        "priv/static/assets/css/kaffy.css",
+        "priv/static/assets/fonts/Ubuntu",
+        "priv/static/assets/images/dashboard/circle.svg",
+        "priv/static/assets/images/favicon/favicon-32x32.png",
+        "priv/static/assets/images/logo.png",
+        "priv/static/assets/images/logo-mini.png",
+        "priv/static/assets/js/dashboard.js",
+        "priv/static/assets/js/hoverable-collapse.js",
+        "priv/static/assets/js/misc.js",
+        "priv/static/assets/js/off-canvas.js",
+        "priv/static/assets/js/phoenix_html.js",
+        "priv/static/assets/js/select-all-checkbox.js",
+        "priv/static/assets/scss/style.css",
+        "priv/static/assets/vendors/chart.js/Chart.min.js",
+        "priv/static/assets/vendors/css/vendor.bundle.base.css",
+        "priv/static/assets/vendors/flatpickr/flatpickr.min.css",
+        "priv/static/assets/vendors/flatpickr/flatpickr.min.js",
+        "priv/static/assets/vendors/fontawesome/css/all.css",
+        "priv/static/assets/vendors/fontawesome/webfonts",
+        "priv/static/assets/vendors/js/ckeditor.js",
+        "priv/static/assets/vendors/js/vendor.bundle.base.js",
+        "mix.exs",
+        "README*",
+        "LICENSE*",
+        "CHANGELOG*"
+      ],
       maintainers: ["Abdullah Esmail"],
       licenses: ["MIT"],
       links: %{
