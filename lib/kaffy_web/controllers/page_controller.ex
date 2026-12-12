@@ -12,7 +12,7 @@ defmodule KaffyWeb.PageController do
 
       page ->
         conn
-        |> put_layout({KaffyWeb.LayoutView, "app.html"})
+        |> put_layout(html: {KaffyWeb.LayoutView, :app})
         |> put_view(page.view)
         |> render(page.template, Map.get(page, :assigns, []))
     end

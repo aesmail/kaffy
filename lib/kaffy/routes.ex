@@ -25,8 +25,9 @@ defmodule Kaffy.Routes do
         plug(:fetch_flash)
         plug(:protect_from_forgery)
         plug(:put_secure_browser_headers)
+        # Kaffy's app/bare layouts are full HTML documents; this pass-through root layout
+        # replaces the host app's root layout so pages are not wrapped in a second <html>.
         plug(:put_root_layout, html: {KaffyWeb.LayoutView, :root})
-        # plug(:put_layout, html: KaffyWeb.LayoutView)
       end
 
       scope unquote(scoped), KaffyWeb do

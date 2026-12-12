@@ -93,7 +93,7 @@ defmodule Kaffy.ResourceForm do
       {:embed, %{cardinality: :one}} ->
         embed = Kaffy.ResourceSchema.embed_struct(schema, field)
         embed_fields = Kaffy.ResourceSchema.fields(embed)
-        embed_changeset = Ecto.Changeset.change(Map.get(data, field) || embed.__struct__)
+        embed_changeset = Ecto.Changeset.change(Map.get(data, field) || embed.__struct__())
 
         inputs_for(form, field, fn fp ->
           [
@@ -433,7 +433,7 @@ defmodule Kaffy.ResourceForm do
                 options.type == :string or
                   (Kaffy.Utils.is_module(options.type) and
                      Kernel.function_exported?(options.type, :type, 0) and
-                     options.type.type == :string)
+                     options.type.type() == :string)
               end)
 
             popular_strings =
